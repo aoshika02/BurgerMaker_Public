@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4251309032517001137
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7884642662994943417}
+  - component: {fileID: 8319384202648441426}
+  m_Layer: 0
+  m_Name: FoodPool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7884642662994943417
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4251309032517001137}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8319384202648441426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4251309032517001137}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99a4e12eb1a46e740aa0a092a15208e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _foodPoolInfos:
+  - FoodType: 1
+    Prefab: {fileID: 4376028003757688629, guid: 5dbb13a7c06fbda49b45cccef1bd80bc,
+      type: 3}
+  - FoodType: 2
+    Prefab: {fileID: 7064945803964180209, guid: 3b08fc79b28cb6b4f9b923bb1884c5cb,
+      type: 3}
+  - FoodType: 3
+    Prefab: {fileID: 2227710855471733284, guid: 405069de5f9f9e342ab94ae5cc7ef998,
+      type: 3}
+  - FoodType: 4
+    Prefab: {fileID: 4464073978862420386, guid: d42800011df9624409a0ad411225d7b0,
+      type: 3}
